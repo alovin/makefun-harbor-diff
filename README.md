@@ -1,8 +1,10 @@
 # Harbor Ledger — Spot the Difference
 
-![make.fun](https://img.shields.io/badge/make.fun-best--spot--the--difference--game-orange)
-![License: MIT](https://img.shields.io/badge/license-MIT-blue)
-![Node 22](https://img.shields.io/badge/node-22-green)
+[![make.fun · best-spot-the-difference-game-20261216-0400](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/alovin/makefun-harbor-diff/rank.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/alovin/makefun-harbor-diff/reward.svg)](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400?utm_source=github&utm_medium=readme&utm_campaign=best-spot-the-difference-game-20261216-0400)
+
+Built for the [make.fun bounty](https://make.fun/bounty/best-spot-the-difference-game-20261216-0400): Make the best spot the difference game.
 
 Two copies of the harbor hang side by side. Someone has re-entered the
 right-hand copy in the ledger with a few details quietly changed — a buoy
